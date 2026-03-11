@@ -164,16 +164,15 @@
 <section class="hero teaser">
   <div class="container is-max-desktop">
     <div class="hero-body">
-      <!-- Replace with your actual teaser figure -->
-      <img src="./static/images/annymatable_teaser.png"
+
+      <img src="./static/images/teaser_annymatable.svg"
            alt="Annymatable teaser image."/>
+
       <h2 class="subtitle has-text-centered">
-        We present <b>Annymatable</b>, a framework to recover animatable 4D humans from a
-        single monocular video and edit both <b>pose</b> and <b>body shape</b> in real time.
-        The avatar is driven by the <b>Anny</b> parametric body model and a
-        <b>mesh-bound 3D Gaussian Splatting</b> representation, enabling unified novel-view,
-        novel-pose, and novel-shape synthesis.
+        Annymatable reconstructs animatable Gaussian avatars from a monocular video
+        while enabling real-time editing of both pose and body shape.
       </h2>
+
     </div>
   </div>
 </section>
@@ -219,7 +218,7 @@
 
 <section class="section">
   <div class="container is-max-desktop">
-    <div class="columns is-centered">
+    <div class="columns is-centered has-text-centered">
       <div class="column">
         <div class="content">
           <h2 class="title is-3">Demo Video</h2>
@@ -302,26 +301,29 @@
 <!-- Method / Overview -->
 <section class="section">
   <div class="container is-max-desktop">
+
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
+
         <h2 class="title is-3">Method Overview</h2>
+
         <div class="content has-text-justified">
           <p>
-            Annymatable combines an explicit parametric human model with a real-time Gaussian
-            rendering pipeline. 3D Gaussians are initialized on a canonical Anny body model,
-            then anchored to the mesh surface so that deformations remain geometrically
-            consistent when the avatar is re-posed or reshaped.
-          </p>
-          <p>
-            This design yields a single unified representation for:
-            <b>novel-view synthesis</b>, <b>novel-pose synthesis</b>, and
-            <b>novel-shape synthesis</b>.
+            Our pipeline reconstructs a Gaussian avatar from monocular video
+            by binding 3D Gaussians to the deformable surface of the Anny
+            parametric body model. This enables consistent rendering under
+            both pose and body-shape changes.
           </p>
         </div>
-        <img src="./static/images/annymatable_method.png"
-             alt="Method overview."/>
+
+      <div style="width:60%; margin:auto;">
+        <img src="./static/images/architecture.svg"
+            alt="Annymatable architecture">
+      </div>
+
       </div>
     </div>
+
   </div>
 </section>
 
@@ -341,8 +343,12 @@
             parameterization avoids the drifting and floating Gaussian artifacts typically
             observed when the underlying body geometry changes.
           </p>
-          <img src="./static/images/annymatable_shape_results.png"
+          
+          <div style="width:60%; margin:auto;">
+          <img src="./static/images/novel_shape.svg"
                alt="Novel shape results."/>
+          </div>
+
         </div>
 
         <div class="content has-text-justified">
@@ -350,14 +356,105 @@
             Annymatable enables unified rendering of <b>novel views</b>,
             <b>novel poses</b>, and <b>novel shapes</b> from a single learned model.
           </p>
-          <img src="./static/images/annymatable_qualitative.png"
-               alt="Qualitative comparisons."/>
+        <img src="./static/images/anny_qualitative-1.svg"
+             alt="Qualitative results"/>
         </div>
 
       </div>
     </div>
   </div>
 </section>
+
+<!-- Results -->
+<section class="section" id="results">
+  <div class="container is-max-desktop">
+
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+
+        <h2 class="title is-3">Results</h2>
+
+        <div class="content has-text-justified">
+          <p>
+            We compare our method with state-of-the-art monocular human avatar
+            reconstruction approaches on ZJU-MoCap and PeopleSnapshot datasets.
+            Our method enables real-time editing of pose and body shape while
+            maintaining competitive rendering quality.
+          </p>
+        </div>
+
+        <!-- TABLE 1 -->
+        <figure class="image" style="margin-top:40px;">
+          <img src="./static/images/table1.png" alt="Table 1">
+          <figcaption class="has-text-centered" style="margin-top:10px;">
+            <b>Table 1.</b> Quantitative results on ZJU-MoCap, monocular video novel view synthesis task. Our method matches or outperforms the best methods in literature on PSNR, SSIM and LPIPS metrics, while being as fast and additionally allowing to interactively change the shape in real-time. * = we re-run the code averaging the runs with fixed seeds.
+          </figcaption>
+        </figure>
+
+        <!-- TABLE 2 -->
+        <figure class="image" style="margin-top:40px;">
+          <img src="./static/images/table2.png" alt="Table 2">
+          <figcaption class="has-text-centered" style="margin-top:10px;">
+            <b>Table 2.</b> Mean quantitative results over all ZJU-MoCap subjects (377–394). Our method matches or outperforms all the recent methods in literature while being pose and shape editable. * = we re-run the code averaging the runs with fixed seeds.
+          </figcaption>
+        </figure>
+
+        <!-- TABLE 3 -->
+        <figure class="image" style="margin-top:40px;">
+          <img src="./static/images/table3.png" alt="Table 3">
+          <figcaption class="has-text-centered" style="margin-top:10px;">
+            <b>Table 3.</b> Quantitative Results on PeopleSnapshot. Our method is competitive with the other methods in literature, matching or outperforming them.
+          </figcaption>
+        </figure>
+
+        <!-- TABLE 4 -->
+        <figure style="margin-top:40px; text-align:center;">
+
+          <div style="width:60%; margin:auto;">
+            <img src="./static/images/table4.png"
+                alt="Table 4"
+                style="width:100%;">
+          </div>
+
+          <figcaption style="margin-top:10px;">
+            <b>Table 4.</b> Ablation studies. Ours<sub>SMPL</sub> is our model without the
+            Anny parametric model and with SMPL in its place. Ours<sub>p+s-n</sub> is the
+            model without the normal offset. Ours<sub>p+s+i</sub> is the model with
+            importance sampling active.
+          </figcaption>
+
+        </figure>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+<!-- Synthetic Dataset -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Synthetic Dataset</h2>
+        <div class="content has-text-justified">
+          <p>
+            We design a synthetic pipeline to generate high-fidelity animated humans that can
+            morph and pose according to the underlying <b>Anny</b> body model. The dataset
+            contains coupled sequences with original and morphed body shapes, enabling precise
+            benchmarking of controlled pose and shape edits.
+          </p>
+          <p>
+            To the best of our knowledge, this is the first dataset providing this degree of
+            controllability for editable 4D humans in a Gaussian avatar setting.  By releasing the pipeline to replicate and augment the dataset, we hope to inspire novel lines of research on precise body shape and pose editing of 4D avatars.
+          </p>
+        <img src="./static/images/metahuman.svg"
+             alt="Synthetic dataset pipeline"/>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 
 
 <!-- GUI -->
@@ -377,7 +474,7 @@
             <b>phenotype-driven shape parameters</b>, serving as a single endpoint for
             code-free novel-view, novel-pose, and novel-shape synthesis.
           </p>
-          <img src="./static/images/annymatable_gui.png"
+          <img src="./static/images/gui.png"
                alt="Annymatable GUI."/>
         </div>
       </div>
@@ -386,58 +483,8 @@
 </section>
 
 
-<!-- Synthetic Dataset -->
-<section class="section">
-  <div class="container is-max-desktop">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Synthetic Dataset</h2>
-        <div class="content has-text-justified">
-          <p>
-            We design a synthetic pipeline to generate high-fidelity animated humans that can
-            morph and pose according to the underlying <b>Anny</b> body model. The dataset
-            contains coupled sequences with original and morphed body shapes, enabling precise
-            benchmarking of controlled pose and shape edits.
-          </p>
-          <p>
-            To the best of our knowledge, this is the first dataset providing this degree of
-            controllability for editable 4D humans in a Gaussian avatar setting.
-          </p>
-          <img src="./static/images/annymatable_dataset.png"
-               alt="Synthetic dataset results."/>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
 
-<!-- Results -->
-<section class="section" id="results">
-  <div class="container is-max-desktop">
-    <div class="columns is-centered has-text-centered">
-      <div class="column is-four-fifths">
-        <h2 class="title is-3">Results</h2>
-        <div class="content has-text-justified">
-          <p>
-            On the mean ZJU-MoCap benchmark, our pose-editable variant
-            <b>Ours<sup>p</sup></b> achieves <b>31.05 PSNR</b>, <b>0.9614 SSIM</b>,
-            and <b>28.30 LPIPS</b>, while the full pose-and-shape editable model
-            <b>Ours<sup>p+s</sup></b> achieves <b>31.01 PSNR</b>, <b>0.9610 SSIM</b>,
-            and <b>31.07 LPIPS</b>.
-          </p>
-          <p>
-            On PeopleSnapshot, <b>Ours<sup>p+s</sup></b> matches or slightly outperforms
-            3DGS-Avatar while preserving the same <b>45-minute training time</b> and
-            <b>50 FPS</b> real-time inference.
-          </p>
-          <img src="./static/images/annymatable_results.png"
-               alt="Quantitative results."/>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
 
 <section class="section" id="bibtex">
