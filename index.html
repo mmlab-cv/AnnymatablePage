@@ -3,24 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="description"
-        content="To Infinity and Beyond 🚀: a GPU-driven memory sharing pipeline to generate and process infinite synthetic data">
-  <meta name="keywords" content="GPU, Unreal Engine, Memory Sharing, VRAM, RAM, Deep Learning, AI">
+        content="Annymatable: Real-Time Gaussian Avatars for Any Body Shape and Pose">
+  <meta name="keywords"
+        content="Gaussian Avatars, Human Avatars, Novel View Synthesis, Computer Animation, Body Shape Editing, 3D Gaussian Splatting">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>To Infinity and Beyond 🚀</title>
+  <title>Annymatable: Real-Time Gaussian Avatars for Any Body Shape and Pose</title>
 
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-PMXG52KP"></script>
+  <!-- Optional analytics: replace with your own ID or remove entirely -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=YOUR_TAG_ID"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-
+    function gtag(){ dataLayer.push(arguments); }
     gtag('js', new Date());
-
-    gtag('config', 'GTM-PMXG52KP');
+    gtag('config', 'YOUR_TAG_ID');
   </script>
+  -->
 
   <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
         rel="stylesheet">
@@ -50,26 +48,27 @@
       <span aria-hidden="true"></span>
     </a>
   </div>
+
   <div class="navbar-menu">
     <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
-      <a class="navbar-item" href="http://mmlabsites.disi.unitn.it/">
-      <span class="icon">
+      <a class="navbar-item" href="./">
+        <span class="icon">
           <i class="fas fa-home"></i>
-      </span>
+        </span>
       </a>
 
       <div class="navbar-item has-dropdown is-hoverable">
         <a class="navbar-link">
-          More Research
+          More
         </a>
         <div class="navbar-dropdown">
-          <a class="navbar-item" href="https://github.com/mmlab-cv/">
-            GitHub
-          </a>
+          <!-- Replace these with real links if available -->
+          <a class="navbar-item" href="#abstract">Abstract</a>
+          <a class="navbar-item" href="#results">Results</a>
+          <a class="navbar-item" href="#bibtex">BibTeX</a>
         </div>
       </div>
     </div>
-
   </div>
 </nav>
 
@@ -79,107 +78,141 @@
     <div class="container is-max-desktop">
       <div class="columns is-centered">
         <div class="column has-text-centered">
-          <h1 class="title is-1 publication-title">To Infinity and Beyond 🚀: a GPU-driven memory sharing pipeline to generate and process infinite synthetic data</h1>
+
+          <h1 class="title is-1 publication-title">
+            Annymatable: Real-Time Gaussian Avatars for Any Body Shape and Pose
+          </h1>
+
           <div class="is-size-5 publication-authors">
+            <!-- The uploaded PDF is anonymous, so keep this anonymous unless you have the final author list -->
             <span class="author-block">
-              <a href="https://scholar.google.com/citations?user=s9d0TmgAAAAJ&hl=en">Daniele Della Pietra</a><sup>1</sup>,</span>
-            <span class="author-block">
-              <a href="https://github.com/mmlab-cv/">Gino Lanzo Hahn</a><sup>1</sup>,</span>
-            <span class="author-block">
-              <a href="https://scholar.google.it/citations?user=r8BzAfcAAAAJ&hl=en">Nicola Garau</a><sup>1,2</sup>
+              <span>Anonymous ECCV 2026 Submission</span>
             </span>
           </div>
 
           <div class="is-size-5 publication-authors">
-            <span class="author-block"><sup>1</sup>University of Trento,</span>
-            <span class="author-block"><sup>2</sup>CNIT</span>
+            <span class="author-block">Paper ID #10391</span>
           </div>
 
           <div class="column has-text-centered">
             <div class="publication-links">
-              <!-- PDF Link. -->
+
+              <!-- Paper Link -->
               <span class="link-block">
-                <a href="static/assets/infinity_paper.pdf"
-                   class="external-link button is-normal is-rounded is-dark" target="_blank">
+                <a href="static/assets/annymatable_paper.pdf"
+                   class="external-link button is-normal is-rounded is-dark"
+                   target="_blank">
                   <span class="icon">
-                      <i class="fas fa-file-pdf"></i>
+                    <i class="fas fa-file-pdf"></i>
                   </span>
                   <span>Paper</span>
                 </a>
               </span>
-              <!-- Short PDF Link. -->
+
+              <!-- Optional Supplementary -->
+              <!--
               <span class="link-block">
-                <a href="static/assets/infinity_short_paper.pdf"
-                   class="external-link button is-normal is-rounded is-dark" target="_blank">
+                <a href="static/assets/annymatable_supplementary.pdf"
+                   class="external-link button is-normal is-rounded is-dark"
+                   target="_blank">
                   <span class="icon">
-                      <i class="fas fa-file-pdf"></i>
+                    <i class="fas fa-file-pdf"></i>
                   </span>
-                  <span>Short Paper</span>
+                  <span>Supplementary</span>
                 </a>
               </span>
-              <!-- Poster Link. -->
+              -->
+
+              <!-- Optional Poster -->
+              <!--
               <span class="link-block">
-                <a href="static/assets/infinity_poster.pdf"
-                   class="external-link button is-normal is-rounded is-dark" target="_blank">
+                <a href="static/assets/annymatable_poster.pdf"
+                   class="external-link button is-normal is-rounded is-dark"
+                   target="_blank">
                   <span class="icon">
-                      <i class="fas fa-file-pdf"></i>
+                    <i class="fas fa-file-pdf"></i>
                   </span>
                   <span>Poster</span>
                 </a>
               </span>
-              <!-- Code Link. -->
+              -->
+
+              <!-- Optional Code -->
+              <!--
               <span class="link-block">
-                <a href="https://github.com/mmlab-cv/Infinity"
-                   class="external-link button is-normal is-rounded is-dark">
+                <a href="https://github.com/your-repo"
+                   class="external-link button is-normal is-rounded is-dark"
+                   target="_blank">
                   <span class="icon">
-                      <i class="fab fa-github"></i>
+                    <i class="fab fa-github"></i>
                   </span>
                   <span>Code</span>
-                  </a>
+                </a>
               </span>
-            </div>
+              -->
 
+            </div>
           </div>
+
         </div>
       </div>
     </div>
   </div>
 </section>
 
+
 <section class="hero teaser">
   <div class="container is-max-desktop">
     <div class="hero-body">
-      <img src="./static/images/4x/infinity_teaser.png"
-            alt="Teaser image."/>
+      <!-- Replace with your actual teaser figure -->
+      <img src="./static/images/annymatable_teaser.png"
+           alt="Annymatable teaser image."/>
       <h2 class="subtitle has-text-centered">
-        Overview of a typical synthetic data generation pipeline <b>(a)</b> and data processing via an algorithm or neural network <b>(b)</b>, versus our fast unified synthetic data generation and processing pipeline <b>(c)</b>.
-      </p>  
+        We present <b>Annymatable</b>, a framework to recover animatable 4D humans from a
+        single monocular video and edit both <b>pose</b> and <b>body shape</b> in real time.
+        The avatar is driven by the <b>Anny</b> parametric body model and a
+        <b>mesh-bound 3D Gaussian Splatting</b> representation, enabling unified novel-view,
+        novel-pose, and novel-shape synthesis.
       </h2>
     </div>
   </div>
 </section>
 
 
-<section class="section">
+<section class="section" id="abstract">
   <div class="container is-max-desktop">
-    <!-- Abstract. -->
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-            <i>What if data generation, manipulation, and training could all happen entirely on the GPU, without ever touching the RAM or the CPU?</i>
-          </p>  
+            Editable digital humans are central to virtual reality, gaming, movie production,
+            and virtual try-on applications. Recent Gaussian-based neural avatars enable
+            high-quality real-time rendering of animated humans but remain tightly coupled
+            to skeletal deformation models, restricting editing to pose variations and requiring
+            retraining for body shape changes.
+          </p>
           <p>
-            In this work, we present a novel pipeline based on Unreal Engine 5, which allows us to generate, render, and process graphics data entirely on the GPU. 
-          </p>  
-          <p>  
-            By keeping the data stored in GPU memory throughout all the steps, we bypass the traditional bottlenecks related to CPU-GPU transfers, significantly accelerating data manipulation and enabling fast training of deep learning algorithms.
+            We introduce <b>Annymatable</b>, a Gaussian avatar framework that enables real-time
+            editing of both body poses and shape within a unified representation, all from a
+            single monocular input video. Our method leverages <b>Anny’s parametric body model</b>
+            to define an explicit and interpretable control space.
+          </p>
+          <p>
+            We propose a geometry-conditioned rendering formulation that binds 3D Gaussians
+            directly to Anny’s deformable mesh surface. This surface-based parameterization
+            ensures a consistent appearance under both pose and shape variations, effectively
+            decoupling learned appearance from the underlying body geometry.
+          </p>
+          <p>
+            Our experiments demonstrate comparable or better performance with respect to the
+            state of the art in <b>PSNR</b>, <b>SSIM</b>, and <b>LPIPS</b>, while enabling, for the
+            first time, interactive body pose and shape manipulation within a unified real-time
+            representation.
           </p>
         </div>
       </div>
     </div>
-    <!--/ Abstract. -->
   </div>
 </section>
 
@@ -187,110 +220,239 @@
 <section class="section">
   <div class="container is-max-desktop">
     <div class="columns is-centered">
-      <!-- Training. -->
       <div class="column">
         <div class="content">
           <h2 class="title is-3">Demo Video</h2>
-          <video id="dollyzoom" autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/SIGGRAPH25Demo.mp4"
-                    type="video/mp4">
+          <!-- Replace with your actual demo video -->
+          <video autoplay controls muted loop playsinline height="100%">
+            <source src="./static/videos/annymatable_demo.mp4" type="video/mp4">
           </video>
         </div>
       </div>
-      <!--/ Training. -->
     </div>
+  </div>
+</section>
 
 
 <section class="section">
   <div class="container is-max-desktop">
-    <!-- Motivation. -->
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Motivation</h2>
         <div class="content has-text-justified">
           <p>
-            The typical workflow—(1) build 3D scenes in a game engine, (2) render and write its data to disk, and finally (3) use that static data as input to an algorithm or neural network—suffers from repeated CPU–GPU round-trips and I/O stalls.
-          </p>  
+            High-fidelity animatable avatar modeling from a single RGB video is a long-standing
+            goal for making digital humans widely accessible beyond controlled capture studios.
+            Recent Gaussian-splatting avatars have made major progress in rendering quality and
+            efficiency, but most methods primarily support <b>novel-view synthesis</b> and
+            <b>pose-driven animation</b>.
+          </p>
           <p>
-            The main bottleneck of this approach is usually the storage, which can contain a finite amount of static data, with a reduced access speed from the graphics hardware. 
-          </p>  
-          <p>  
-            Our contribution is twofold: (i) generating an infinite amount of data in real-time on the GPU, and (ii) consuming it without storing it anywhere, bypassing the delays due to storage access.
+            In contrast, <b>interactive body-shape editing</b> is still largely unsupported.
+            Naive shape edits often break the alignment between learned Gaussians and the
+            underlying body geometry, causing drifting, floating, or distorted appearance.
+          </p>
+          <p>
+            Annymatable addresses this limitation by using the <b>Anny</b> body model as an
+            explicit control space and by binding 3D Gaussians directly to the deformable mesh
+            surface. This preserves a stable correspondence between appearance and geometry,
+            enabling unified, real-time control of both pose and shape.
           </p>
         </div>
       </div>
     </div>
-    <!--/ Motivation. -->
   </div>
 </section>
 
 
-<!-- Use Cases -->
 <section class="section">
   <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
-        <h2 class="title is-3">Use Cases</h2>
+        <h2 class="title is-3">Main Contributions</h2>
         <div class="content has-text-justified">
-          <p>
-            Multi-camera sharing of images and character rig.
-          </p>
-          <img src="./static/images/4x/infinity_qualitative_1.png"
-               alt="Qualitative results 1."/>
-        </div>
-        <div class="content has-text-justified">
-          <p>
-            Real-time rendering and sharing of a complex scenario.
-          </p>
-          <img src="./static/images/4x/infinity_qualitative_2.png"
-               alt="Qualitative results 1."/>
+          <ul>
+            <li>
+              We introduce <b>Annymatable</b>, a unified monocular Gaussian avatar model that
+              supports <b>novel-view synthesis</b> and <b>real-time editing</b> of both
+              body pose and body shape without retraining.
+            </li>
+            <li>
+              We propose a <b>geometry-conditioned parameterization</b> that binds Gaussians
+              to the deformable surface of the <b>Anny</b> body model, preserving consistent
+              appearance under pose and shape changes.
+            </li>
+            <li>
+              We demonstrate <b>state-of-the-art or competitive rendering quality</b> on
+              monocular avatar benchmarks.
+            </li>
+            <li>
+              We introduce a <b>realistic synthetic dataset</b> with articulated poses and
+              paired original / shape-altered identities for controlled evaluation of pose and
+              body-shape variations.
+            </li>
+          </ul>
         </div>
       </div>
     </div>
   </div>
+</section>
+
+
+<!-- Method / Overview -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Method Overview</h2>
+        <div class="content has-text-justified">
+          <p>
+            Annymatable combines an explicit parametric human model with a real-time Gaussian
+            rendering pipeline. 3D Gaussians are initialized on a canonical Anny body model,
+            then anchored to the mesh surface so that deformations remain geometrically
+            consistent when the avatar is re-posed or reshaped.
+          </p>
+          <p>
+            This design yields a single unified representation for:
+            <b>novel-view synthesis</b>, <b>novel-pose synthesis</b>, and
+            <b>novel-shape synthesis</b>.
+          </p>
+        </div>
+        <img src="./static/images/annymatable_method.png"
+             alt="Method overview."/>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Qualitative / Use Cases -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+
+        <h2 class="title is-3">Qualitative Results</h2>
+
+        <div class="content has-text-justified">
+          <p>
+            Our method produces high-fidelity reconstructions while maintaining stable
+            appearance under both articulation and body-shape deformation. The surface-anchored
+            parameterization avoids the drifting and floating Gaussian artifacts typically
+            observed when the underlying body geometry changes.
+          </p>
+          <img src="./static/images/annymatable_shape_results.png"
+               alt="Novel shape results."/>
+        </div>
+
+        <div class="content has-text-justified">
+          <p>
+            Annymatable enables unified rendering of <b>novel views</b>,
+            <b>novel poses</b>, and <b>novel shapes</b> from a single learned model.
+          </p>
+          <img src="./static/images/annymatable_qualitative.png"
+               alt="Qualitative comparisons."/>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- GUI -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Interactive GUI</h2>
+        <div class="content has-text-justified">
+          <p>
+            To facilitate interactive evaluation, we provide a lightweight GUI that loads a
+            trained checkpoint and visualizes the avatar in real time while manipulating the
+            underlying <b>Anny</b> control parameters.
+          </p>
+          <p>
+            The interface supports on-the-fly edits of both <b>pose</b> and
+            <b>phenotype-driven shape parameters</b>, serving as a single endpoint for
+            code-free novel-view, novel-pose, and novel-shape synthesis.
+          </p>
+          <img src="./static/images/annymatable_gui.png"
+               alt="Annymatable GUI."/>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Synthetic Dataset -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Synthetic Dataset</h2>
+        <div class="content has-text-justified">
+          <p>
+            We design a synthetic pipeline to generate high-fidelity animated humans that can
+            morph and pose according to the underlying <b>Anny</b> body model. The dataset
+            contains coupled sequences with original and morphed body shapes, enabling precise
+            benchmarking of controlled pose and shape edits.
+          </p>
+          <p>
+            To the best of our knowledge, this is the first dataset providing this degree of
+            controllability for editable 4D humans in a Gaussian avatar setting.
+          </p>
+          <img src="./static/images/annymatable_dataset.png"
+               alt="Synthetic dataset results."/>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
 
 <!-- Results -->
-<section class="section">
+<section class="section" id="results">
   <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Results</h2>
         <div class="content has-text-justified">
           <p>
-            Quantitative results on three separate tasks, averaged over 1000 iterations.
+            On the mean ZJU-MoCap benchmark, our pose-editable variant
+            <b>Ours<sup>p</sup></b> achieves <b>31.05 PSNR</b>, <b>0.9614 SSIM</b>,
+            and <b>28.30 LPIPS</b>, while the full pose-and-shape editable model
+            <b>Ours<sup>p+s</sup></b> achieves <b>31.01 PSNR</b>, <b>0.9610 SSIM</b>,
+            and <b>31.07 LPIPS</b>.
           </p>
-          <img src="./static/images/4x/infinity_results.png"
-               alt="Results."/>
+          <p>
+            On PeopleSnapshot, <b>Ours<sup>p+s</sup></b> matches or slightly outperforms
+            3DGS-Avatar while preserving the same <b>45-minute training time</b> and
+            <b>50 FPS</b> real-time inference.
+          </p>
+          <img src="./static/images/annymatable_results.png"
+               alt="Quantitative results."/>
         </div>
       </div>
     </div>
   </div>
+</section>
 
 
-
-<section class="section" id="BibTeX">
+<section class="section" id="bibtex">
   <div class="container is-max-desktop content">
     <h2 class="title">BibTeX</h2>
-    <pre><code>@inproceedings{10.1145/3721250.3742983,
-    author = {Della Pietra, Daniele and Lanzo Hahn, Gino and Garau, Nicola},
-    title = {To Infinity and Beyond: a GPU-driven memory sharing pipeline to generate and process infinite synthetic data},
-    year = {2025},
-    isbn = {9798400715495},
-    publisher = {Association for Computing Machinery},
-    address = {New York, NY, USA},
-    url = {https://doi.org/10.1145/3721250.3742983},
-    doi = {10.1145/3721250.3742983},
-    abstract = {What if data generation, manipulation, and training could all happen entirely on the GPU, without ever touching the RAM or the CPU? In this work, we present a novel pipeline based on Unreal Engine 5, which allows us to generate, render, and process graphics data entirely on the GPU. By keeping the data stored in GPU memory throughout all the steps, we bypass the traditional bottlenecks related to CPU-GPU transfers, significantly accelerating data manipulation and enabling fast training of deep learning algorithms. Traditional storage systems impose latency and capacity limitations, which become increasingly problematic as data volume increases. Our method demonstrates substantial performance improvements on multiple benchmarks, offering a new paradigm for integrating game engines with data-driven applications. More information on our project page: https://mmlab-cv.github.io/Infinity/},
-    booktitle = {Proceedings of the Special Interest Group on Computer Graphics and Interactive Techniques Conference Posters},
-    articleno = {75},
-    numpages = {2},
-    keywords = {Computer Graphics, GPU, Datasets, AI, Deep Learning},
-    location = {
-    },
-    series = {SIGGRAPH Posters '25}
-}
-</code></pre>
+<pre><code>@misc{annymatable2026,
+  title        = {Annymatable: Real-Time Gaussian Avatars for Any Body Shape and Pose},
+  author       = {Anonymous},
+  year         = {2026},
+  note         = {Anonymous ECCV 2026 submission, Paper ID 10391}
+}</code></pre>
+    <p>
+      <!-- Replace this BibTeX with the final camera-ready version once the paper is no longer anonymous -->
+      Please replace this entry with the final camera-ready citation once author names and venue details are public.
+    </p>
   </div>
 </section>
 
@@ -298,19 +460,24 @@
 <footer class="footer">
   <div class="container">
     <div class="content has-text-centered">
-      <a class="icon-link"
-         href="./static/videos/nerfies_paper.pdf">
+      <a class="icon-link" href="static/assets/annymatable_paper.pdf">
         <i class="fas fa-file-pdf"></i>
       </a>
-      <a class="icon-link" href="https://github.com/keunhong" class="external-link" disabled>
+
+      <!-- Optional GitHub link -->
+      <!--
+      <a class="icon-link" href="https://github.com/your-repo" class="external-link">
         <i class="fab fa-github"></i>
       </a>
+      -->
     </div>
+
     <div class="columns is-centered">
       <div class="column is-8">
         <div class="content">
           <p>
-            We thank the authors of <a href="https://nerfies.github.io/">Nerfies</a> that kindly open sourced the template of this website.
+            Website template adapted from the academic project-page style popularized by
+            Nerfies and related open-source research pages.
           </p>
         </div>
       </div>
