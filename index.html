@@ -219,13 +219,32 @@
 <section class="section">
   <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
-      <div class="column">
-        <div class="content">
-          <h2 class="title is-3">Demo Video</h2>
-          <!-- Replace with your actual demo video -->
-          <video autoplay controls muted loop playsinline height="100%">
-            <source src="./static/videos/annymatable_demo.mp4" type="video/mp4">
-          </video>
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Demo Videos</h2>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="hero is-light is-small">
+  <div class="hero-body">
+    <div class="container">
+      <!-- Alternative test active: 3 gifs in a row; older 1-gif settings are commented in static/js/index.js and static/css/index.css. -->
+      <div id="results-carousel" class="carousel results-carousel">
+        <div class="item">
+          <img src="./static/videos/377.gif" alt="Subject 377 demo">
+        </div>
+        <div class="item">
+          <img src="./static/videos/386.gif" alt="Subject 386 demo">
+        </div>
+        <div class="item">
+          <img src="./static/videos/392.gif" alt="Subject 392 demo">
+        </div>
+        <div class="item">
+          <img src="./static/videos/393.gif" alt="Subject 393 demo">
+        </div>
+        <div class="item">
+          <img src="./static/videos/394.gif" alt="Subject 394 demo">
         </div>
       </div>
     </div>
@@ -474,8 +493,14 @@
             <b>phenotype-driven shape parameters</b>, serving as a single endpoint for
             code-free novel-view, novel-pose, and novel-shape synthesis.
           </p>
-          <img src="./static/images/gui.png"
-               alt="Annymatable GUI."/>
+          <div class="gui-video-stack">
+            <video autoplay controls muted loop playsinline height="100%">
+              <source src="./static/videos/GUI2.mp4" type="video/mp4">
+            </video>
+            <video autoplay controls muted loop playsinline height="100%">
+              <source src="./static/videos/GUi3.mp4" type="video/mp4">
+            </video>
+          </div>
         </div>
       </div>
     </div>
@@ -490,16 +515,10 @@
 <section class="section" id="bibtex">
   <div class="container is-max-desktop content">
     <h2 class="title">BibTeX</h2>
-<pre><code>@misc{annymatable2026,
-  title        = {Annymatable: Real-Time Gaussian Avatars for Any Body Shape and Pose},
-  author       = {Anonymous},
-  year         = {2026},
-  note         = {Anonymous ECCV 2026 submission, Paper ID 10391}
-}</code></pre>
+
     <p>
       <!-- Replace this BibTeX with the final camera-ready version once the paper is no longer anonymous -->
-      Please replace this entry with the final camera-ready citation once author names and venue details are public.
-    </p>
+Coming soon    </p>
   </div>
 </section>
 

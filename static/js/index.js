@@ -30,12 +30,16 @@ $(document).ready(function() {
     });
 
     var options = {
-			slidesToScroll: 1,
+			slidesToScroll: 1, // Keep this at 1 so arrows move one item at a time.
+      // Older setup (single gif visible):
+      // slidesToShow: 1,
 			slidesToShow: 3,
 			loop: true,
 			infinite: true,
 			autoplay: false,
 			autoplaySpeed: 3000,
+      navigation: true,
+      pagination: false,
     }
 
 		// Initialize all div with carousel class
@@ -72,7 +76,6 @@ $(document).ready(function() {
     });
     setInterpolationImage(0);
     $('#interpolation-slider').prop('max', NUM_INTERP_FRAMES - 1);
-
     bulmaSlider.attach();
 
 })
